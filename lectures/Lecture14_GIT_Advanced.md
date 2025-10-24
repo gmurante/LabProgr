@@ -989,8 +989,8 @@ gcc -O3 -fopenmp -o nbody main.c gravity.c integrator.c -lm
 - GSL (GNU Scientific Library)
 
 ## License
+
 MIT License
-```
 
 **Why README matters:**
 - First thing people see on GitHub
